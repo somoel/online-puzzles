@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+*.log
+.env.local
+.env*.local
+public/wasm/*.wasm
+public/wasm/*.js
+public/puzzles/*.html
+public/puzzles/*.js
+public/puzzles/*.wasm
+tsconfig.tsbuildinfo
